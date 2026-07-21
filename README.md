@@ -25,12 +25,12 @@ Documentation is almost always outdated or non-existent. **DocBot** solves this 
 1. **Install**
 
    ```bash
-   git clone <repo-url> && cd docbot
+   git clone https://github.com/ariobarin/docbot.git && cd docbot
    uv pip install -e .
    ```
 
 2. **Configure**
-   Create a `.env` file with your `BACKBOARD_API_KEY`.
+   Create a `.env` file with your `BACKBOARD_API_KEY`. DocBot talks to LLMs through [Backboard](https://backboard.io), a hosted OpenAI-compatible gateway; point it at any compatible endpoint by setting `BACKBOARD_BASE_URL` as well.
 
 3. **Initialize & Generate**
 
@@ -101,3 +101,7 @@ DocBot uses a high-concurrency **Map-Reduce** pipeline:
 
 - **Backend**: Python, FastAPI, Typer, Pydantic, Tree-sitter
 - **Frontend**: React, Vite, React Flow (interactive graphs), Tailwind
+
+## License
+
+Released under the [MIT License](LICENSE). Roadmap and internal planning notes live under [`docs/`](docs/).

@@ -104,7 +104,7 @@ SCAN -> PLAN -> EXPLORE (parallel) -> REDUCE -> RENDER (parallel)
 
 ## Roadmap Context
 
-See `ROADMAP.md` and `CHECKLIST.md` for the planned evolution:
+See `docs/ROADMAP.md` and `docs/CHECKLIST.md` for the planned evolution:
 
 -   **Phase 1:** Multi-language support via tree-sitter + LLM fallback extraction. [COMPLETE]
 -   **Phase 2:** Interactive webapp -- FastAPI backend + React SPA. [COMPLETE]
