@@ -12,6 +12,16 @@
 
 Documentation is almost always outdated or non-existent. **DocBot** solves this by autonomously mapping your system architecture in seconds, not days. It parallelizes codebase exploration using specialized agents to extract deep semantic understanding—from high-level components to individual symbols.
 
+## Demo
+
+[![DocBot guided tour with repository explanations, source links, and an architecture diagram](assets/guided-tour.jpg)](https://www.youtube.com/watch?v=LN9GxjALn_Q&t=35s)
+
+[Watch the guided tour](https://www.youtube.com/watch?v=LN9GxjALn_Q&t=35s) to see
+DocBot step through a repository with explanations and links to the source files.
+Preview from the team's demo, uploaded by Ricky Tang. The
+[full video](https://www.youtube.com/watch?v=LN9GxjALn_Q) also covers the dashboard,
+file browser, architecture graph, and diff view.
+
 ## Features
 
 - **Interactive Architecture Maps**: Dynamically renders a whiteboard-style graph of your entire system that you can actually chat with.
