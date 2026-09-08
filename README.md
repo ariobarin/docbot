@@ -14,11 +14,11 @@ Documentation is almost always outdated or non-existent. **DocBot** solves this 
 
 ## Demo
 
-[![DocBot guided tour with repository explanations, source links, and an architecture diagram](assets/guided-tour.jpg)](https://www.youtube.com/watch?v=LN9GxjALn_Q&t=35s)
+https://github.com/user-attachments/assets/8ae00195-222e-4a96-8ce2-abe5e41596d7
 
-[Watch the guided tour](https://www.youtube.com/watch?v=LN9GxjALn_Q&t=35s) to see
-DocBot step through a repository with explanations and links to the source files.
-Preview from the team's demo, uploaded by Ricky Tang. The
+DocBot steps through a repository with explanations and links to source files.
+This 22-second guided-tour excerpt retains the original audio from the team's
+demo, uploaded by Ricky Tang. The
 [full video](https://www.youtube.com/watch?v=LN9GxjALn_Q) also covers the dashboard,
 file browser, architecture graph, and diff view.
 
